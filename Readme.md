@@ -25,11 +25,6 @@ Para medir el rendimiento del modelo se consideran serían adecuadas las siguien
 1.	Accuracy (exactitud global): Esta métrica indica el porcentaje de clasificaciones correctas sobre el total. Ejemplo: un valor de 0.97 significa que el 97% de las hojas fueron clasificadas correctamente.
 Las siguientes métricas no resultarían tan indispensables debido a que el accuracy es confiable y hasta podría ser suficiente cuando las clases están balanceadas, sin embargo serían otros indicativos de que tan bien realmente está clasificando este modelo que se está considerando.
 2.	Matriz de confusión: Muestra en detalle qué clases se clasificaron bien y cuáles se clasificaron erróneamente. Permite identificar errores críticos, por ejemplo, confundir HLB con deficiencia de zinc.
-3.	Precisión, Recall y F1-score por clase
-o	Precisión: de todas las veces que se predijo “HLB”, cuántas eran realmente HLB.
-o	Recall (sensibilidad): de todas las hojas que realmente eran HLB, cuántas fueron detectadas.
-o	F1-score: equilibrio entre precisión y recall, útil cuando los errores tienen distinto impacto.
-Ultimas Observaciones:
 Se podría pensar en aplicar otro modelo de clasificación como por ejemplo un Árbol de Decisión, pero se considera que Random Forest parece ser la elección más adecuada para este problema, ya que mitiga el riesgo de overfitting, que podría acarrear un árbol de decisión, y por ende ofrece un mejor desempeño para este caso. 
 También se considera que no es necesario o no parece serlo aplicar PCA a este dataset ya que el mismo no tiene demasiada dimensionalidad y el modelo considerado no lo requiere de manera estricta pues evalúa aquellas variables mas relevantes.
 
